@@ -1,0 +1,2 @@
+[console_scripts]
+fastsim = main:cli

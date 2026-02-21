@@ -1,0 +1,17 @@
+Metadata-Version: 2.4
+Name: fastsim
+Version: 0.1.0
+Summary: Incremental GPU-Accelerated RTL Simulator
+Author: FastSim Team
+Requires-Python: >=3.8
+License-File: LICENSE
+Requires-Dist: pyverilog>=1.2.0
+Requires-Dist: pycuda>=2021.1
+Requires-Dist: numpy>=1.21.0
+Requires-Dist: click>=8.0.0
+Requires-Dist: tqdm>=4.62.0
+Dynamic: author
+Dynamic: license-file
+Dynamic: requires-dist
+Dynamic: requires-python
+Dynamic: summary

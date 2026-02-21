@@ -1,0 +1,5 @@
+pyverilog>=1.2.0
+pycuda>=2021.1
+numpy>=1.21.0
+click>=8.0.0
+tqdm>=4.62.0

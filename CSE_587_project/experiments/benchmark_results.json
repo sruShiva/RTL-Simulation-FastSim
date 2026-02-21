@@ -1,0 +1,35 @@
+[
+  {
+    "description": "Full compilation (baseline)",
+    "elapsed_time": 0.008226633071899414,
+    "files": [
+      "/Users/sruthishivaramakrishnan/Documents/CSE_587_project/benchmarks/simple_and.v",
+      "/Users/sruthishivaramakrishnan/Documents/CSE_587_project/benchmarks/simple_alu.v",
+      "/Users/sruthishivaramakrishnan/Documents/CSE_587_project/benchmarks/counter.v"
+    ],
+    "success": true,
+    "error": null
+  },
+  {
+    "description": "Incremental compilation (no changes)",
+    "elapsed_time": 0.006224155426025391,
+    "files": [
+      "/Users/sruthishivaramakrishnan/Documents/CSE_587_project/benchmarks/simple_and.v",
+      "/Users/sruthishivaramakrishnan/Documents/CSE_587_project/benchmarks/simple_alu.v",
+      "/Users/sruthishivaramakrishnan/Documents/CSE_587_project/benchmarks/counter.v"
+    ],
+    "success": true,
+    "error": null
+  },
+  {
+    "description": "Incremental compilation (1 module changed)",
+    "elapsed_time": 0.0067768096923828125,
+    "files": [
+      "/Users/sruthishivaramakrishnan/Documents/CSE_587_project/benchmarks/simple_and.v",
+      "/Users/sruthishivaramakrishnan/Documents/CSE_587_project/benchmarks/simple_alu.v",
+      "/Users/sruthishivaramakrishnan/Documents/CSE_587_project/benchmarks/counter.v"
+    ],
+    "success": true,
+    "error": null
+  }
+]
